@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272705105238",
+    "project_id": "appanote-1749c",
+    "storage_bucket": "appanote-1749c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272705105238:android:e59fe9f4fb2c7b71dfbaf7",
+        "android_client_info": {
+          "package_name": "appnote12.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTyXwwOE-WIk38Ku4fncDALVL2tjOfcp8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
